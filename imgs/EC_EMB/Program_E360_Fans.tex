@@ -1,0 +1,101 @@
+\documentclass[]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{etoolbox}
+\usepackage{listings}
+\usepackage{url}
+%opening
+\title{Programing EMB-PABST E360 Fans}
+\author{Nyle Systems Controls Group}
+
+\begin{document}
+
+\maketitle
+
+
+\section*{Equipment Requirements:}
+Fan Programming tool.
+\section*{Software Requirements:}
+EC-Control
+EC-Clone
+
+
+\section*{Process:}
+The Fans require power to be programmed.  
+
+\begin{itemize}
+	\item Remove the electrical access cover.
+	\item insert the programming cable
+	\item Attach the battery, to the programming tool
+	\item insert the usb cable into your computer. 
+	\item select the fan profile you want to install. double click "e360\_FanProfile\_1.0.modbus"
+	\item Left: \textbf{Device Address 1}, Right, \textbf{Device address 2}
+	\item select Change device address to match the fan you are programming.
+	\item click Write to device
+\end{itemize}
+\textbf{Please Note: } Only 1 fan may be programmed at a time using the fan programming tool
+
+
+Tear-down: 
+\begin{itemize}
+	\item disconnect the modbus adapter from the PC
+	\item disconnect the battery from the programming tool
+	\item disconnect the Programmer from the fan. 
+	\item if applicable, reattach the fan data terminal block.
+\end{itemize}
+\textbf{Programmer removal:} A retaining clip is present in the fan electrical enclosure.  To remove the fan programming tool the clip must be gently pushed to the side, in order to remove the fan programming tool. grab the terminal block of the Fan programming tool, and gently push the clip to the side to remove the fan programming tool.\\
+
+\textit{Failing to do so gingerly may result in the clip being damaged, putting unnecessary strain on the fan programming tool wires, or other damage to the fan, such as bending of the interface pins}.\\
+
+
+
+ These steps are listed in order to mitigate risks to the fans, and your PC. The risk of inserting and removing powered electronics to systems is low, but can be avoided by following these steps in order.
+
+\section*{Troubleshooting:}
+There are Firmware variants of the EMB-Pabst fans. The variants are not clearly labeled anywhere on the fans. The program will fail to write.\\ 
+A variety of cryptic messages, may appear, possibly in German. If this happens, the simplest solution is to use the alternate Firmware Profile file:
+"e360Dump.modbus"
+It is the same configuration of the e360 fan, but using the modified firmware file. 
+
+What to do if one of the two fans has the alternate firmware: \textbf{Dont worry about it}. The configurations are the same. Just make sure that the appropriate Device Address is selected before programming. 
+
+\textbf{other nuisance operations}: EC-Clone and EC-Control can not bother operate at the same time. 
+
+\section*{Optional Software config:}
+The EC-Clone, and EC-Control applications have passwords to use the software. 
+passwd: \textbf{ECisCOOL}
+
+the password is annoying though. you can set the software to not prompt for a password, by changing the password to an empty field. This makes using the software less annoying. Once configured to no password, you'll never be prompted for a password again.
+\begin{figure}
+	\centering
+	\includegraphics[width=0.7\linewidth]{ec_control_pass}
+	\caption{}
+	\label{fig:eccontrolpass}
+\end{figure}
+
+\begin{figure}
+	\centering
+	\includegraphics[width=0.7\linewidth]{ec-clone_pass}
+	\caption{}
+	\label{fig:ec-clonepass}
+\end{figure}
+
+
+\section*{}
+\section*{}
+
+
+
+\end{document}
+
