@@ -1,0 +1,171 @@
+register,scope,original_e360,ecclone_readback,older_dump_incompatible,original_vs_readback
+0xD00D,ecclone5 COPY,,,,ABSENT
+0xD00E,ecclone5 COPY,,,,ABSENT
+0xD101,ecclone5 COPY,1,1,1,MATCH
+0xD102,ecclone5 COPY,1,1,1,MATCH
+0xD103,ecclone5 COPY,1,1,1,MATCH
+0xD104,ecclone5 COPY,1,1,1,MATCH
+0xD105,ecclone5 COPY,0,0,0,MATCH
+0xD106,ecclone5 COPY,2,2,2,MATCH
+0xD107,ecclone5 COPY,2,2,2,MATCH
+0xD108,ecclone5 COPY,0,0,0,MATCH
+0xD109,ecclone5 COPY,0,0,0,MATCH
+0xD10A,ecclone5 COPY,128,128,128,MATCH
+0xD10B,ecclone5 COPY,128,128,128,MATCH
+0xD10C,ecclone5 COPY,4096,4096,4096,MATCH
+0xD10D,ecclone5 COPY,4096,4096,4096,MATCH
+0xD10E,ecclone5 COPY,255,255,255,MATCH
+0xD10F,ecclone5 COPY,255,255,255,MATCH
+0xD110,ecclone5 COPY,13,13,13,MATCH
+0xD111,ecclone5 COPY,13,13,13,MATCH
+0xD112,ecclone5 COPY,1,1,1,MATCH
+0xD113,ecclone5 COPY,1,1,1,MATCH
+0xD119,ecclone5 COPY,1700,1700,1590,MATCH
+0xD11F,ecclone5 COPY,5,5,5,MATCH
+0xD120,ecclone5 COPY,5,5,5,MATCH
+0xD12A,ecclone5 COPY,0,0,0,MATCH
+0xD12B,ecclone5 COPY,0,0,0,MATCH
+0xD12C,ecclone5 COPY,64512,64512,64512,MATCH
+0xD12D,ecclone5 COPY,65535,65535,65535,MATCH
+0xD12E,ecclone5 COPY,1,1,1,MATCH
+0xD130,ecclone5 COPY,0,0,0,MATCH
+0xD136,ecclone5 COPY,43,43,42,MATCH
+0xD137,ecclone5 COPY,110,110,110,MATCH
+0xD138,ecclone5 COPY,115,115,115,MATCH
+0xD13C,ecclone5 COPY,0,0,0,MATCH
+0xD13D,ecclone5 COPY,0,0,0,MATCH
+0xD13E,ecclone5 COPY,64512,64512,64512,MATCH
+0xD13F,ecclone5 COPY,65535,65535,65535,MATCH
+0xD140,ecclone5 COPY,1966,1966,1966,MATCH
+0xD141,ecclone5 COPY,0,0,0,MATCH
+0xD142,ecclone5 COPY,65535,65535,65535,MATCH
+0xD143,ecclone5 COPY,65280,65280,65280,MATCH
+0xD145,ecclone5 COPY,0,0,0,MATCH
+0xD147,ecclone5 COPY,1,1,1,MATCH
+0xD148,ecclone5 COPY,1,1,1,MATCH
+0xD149,additional Appendix B candidate,4,4,4,MATCH
+0xD14A,additional Appendix B candidate,0,0,0,MATCH
+0xD14D,ecclone5 COPY,130,130,135,MATCH
+0xD14E,ecclone5 COPY,145,145,145,MATCH
+0xD150,ecclone5 COPY,0,0,0,MATCH
+0xD152,ecclone5 COPY,9,9,9,MATCH
+0xD153,ecclone5 COPY,2,2,2,MATCH
+0xD155,ecclone5 COPY,130,130,112,MATCH
+0xD158,ecclone5 COPY,0,0,0,MATCH
+0xD159,ecclone5 COPY,2,2,2,MATCH
+0xD15A,ecclone5 COPY,4,4,4,MATCH
+0xD15B,ecclone5 COPY,2,2,2,MATCH
+0xD15C,ecclone5 COPY,0,0,0,MATCH
+0xD15D,ecclone5 COPY,32768,32768,32768,MATCH
+0xD15E,ecclone5 COPY,80,80,80,MATCH
+0xD15F,ecclone5 COPY,3277,3277,3277,MATCH
+0xD160,ecclone5 COPY,0,0,0,MATCH
+0xD161,ecclone5 COPY,0,0,0,MATCH
+0xD162,ecclone5 COPY,0,0,0,MATCH
+0xD163,ecclone5 COPY,0,0,0,MATCH
+0xD164,ecclone5 COPY,65535,65535,65535,MATCH
+0xD165,ecclone5 COPY,65535,65535,65535,MATCH
+0xD166,ecclone5 COPY,65535,65535,65535,MATCH
+0xD167,ecclone5 COPY,65535,65535,65535,MATCH
+0xD168,ecclone5 COPY,65535,65535,65535,MATCH
+0xD169,ecclone5 COPY,65535,65535,65535,MATCH
+0xD16A,ecclone5 COPY,0,0,0,MATCH
+0xD16B,ecclone5 COPY,1,1,1,MATCH
+0xD16C,ecclone5 COPY,0,0,0,MATCH
+0xD16D,ecclone5 COPY,13,13,13,MATCH
+0xD16E,ecclone5 COPY,21026,21026,21026,MATCH
+0xD16F,ecclone5 COPY,1,1,1,MATCH
+0xD400,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD401,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD402,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD403,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD404,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD405,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD406,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD407,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD408,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD409,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD40A,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD40B,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD40C,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD40D,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD40E,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD40F,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD480,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD481,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD482,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD483,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD484,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD485,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD486,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD487,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD488,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD489,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD48A,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD48B,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD48C,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD48D,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD48E,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD48F,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD490,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD491,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD492,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD493,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD494,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD495,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD496,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD497,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD498,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD499,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD49A,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD49B,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD49C,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD49D,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD49E,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD49F,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD500,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD501,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD502,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD503,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD504,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD505,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD506,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD507,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD508,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD509,additional Appendix B candidate,65535,65535,65535,MATCH
+0xD540,additional Appendix B candidate,2987,2987,2987,MATCH
+0xD541,additional Appendix B candidate,28409,28409,28409,MATCH
+0xD542,additional Appendix B candidate,49848,49848,49848,MATCH
+0xD543,additional Appendix B candidate,17749,17749,17749,MATCH
+0xD544,additional Appendix B candidate,8824,8824,8824,MATCH
+0xD545,additional Appendix B candidate,12000,12000,12000,MATCH
+0xD546,additional Appendix B candidate,15726,15726,15726,MATCH
+0xD547,additional Appendix B candidate,27449,27449,27449,MATCH
+0xD548,additional Appendix B candidate,351,351,351,MATCH
+0xD549,additional Appendix B candidate,46556,46556,46556,MATCH
+0xD603,ecclone5 COPY,0,0,,MATCH
+0xD604,ecclone5 COPY,0,0,,MATCH
+0xD605,ecclone5 COPY,0,0,,MATCH
+0xD606,ecclone5 COPY,0,0,,MATCH
+0xD607,ecclone5 COPY,0,0,,MATCH
+0xD608,ecclone5 COPY,0,0,,MATCH
+0xD609,ecclone5 COPY,0,0,,MATCH
+0xD60A,ecclone5 COPY,0,0,,MATCH
+0xD60B,ecclone5 COPY,0,0,,MATCH
+0xD60C,ecclone5 COPY,0,0,,MATCH
+0xD60D,ecclone5 COPY,0,0,,MATCH
+0xD60E,ecclone5 COPY,0,0,,MATCH
+0xD60F,ecclone5 COPY,0,0,,MATCH
+0xD610,ecclone5 COPY,0,0,,MATCH
+0xD611,ecclone5 COPY,0,0,,MATCH
+0xD612,ecclone5 COPY,0,0,,MATCH
+0xD613,ecclone5 COPY,0,0,,MATCH
+0xD614,ecclone5 COPY,0,0,,MATCH
+0xD615,ecclone5 COPY,0,0,,MATCH
+0xD616,ecclone5 COPY,0,0,,MATCH
+0xD617,ecclone5 COPY,0,0,,MATCH
+0xD620,ecclone5 COPY,0,0,,MATCH
+0xD621,ecclone5 COPY,0,0,,MATCH
+0xD622,ecclone5 COPY,65535,65535,,MATCH
+0xD623,ecclone5 COPY,65535,65535,,MATCH
+0xD624,ecclone5 COPY,1920,1920,,MATCH

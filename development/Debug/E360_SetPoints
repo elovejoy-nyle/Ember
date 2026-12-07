@@ -1,0 +1,13 @@
+D0226 LWT Input, set at        140
+D0321 Ext Diff, set at         15
+D0083 purge max, set at        60
+D0084 purge cutout, set at     120
+D6640 min valve, set at        36
+D0555 flow low limit, set at   1
+D0447 max defrost time, set at 3600
+D0446 defrost cutin delay set@ 60
+D0442 defrost cutout, set at   38
+D0780 frz 1 cutin, set at      36
+D0781 frz 1 cutout, set at     38
+D0779 frz 2 cutin, set at      34
+D0778 frz 2 cutout, set at     36
