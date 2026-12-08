@@ -309,6 +309,19 @@ def program(port,a,profile):
     status(f'PASS: address {target} verified'+('; all 168 captured E360 profile registers verified after reset' if h is not None else ''), True)
     return 0
 
+def search_progress(text=None):
+    """One self-overwriting status line on the real console, even in silent mode.
+
+    Written to sys.__stderr__ so -s redirection does not hide it, and only when
+    that is a terminal, so automation capturing output still sees PASS/FAIL only.
+    text=None clears the line.
+    """
+    console = sys.__stderr__
+    if console is None or not console.isatty():
+        return
+    console.write('\r' + (text or '').ljust(40) + ('' if text else '\r'))
+    console.flush()
+
 def discover_address(port, baud):
     """Find the first responding device on a dedicated single-fan bus."""
     original_timeout = port.timeout
@@ -316,6 +329,7 @@ def discover_address(port, baud):
     try:
         port.timeout = min(original_timeout, 0.2)
         for address in range(1, 248):
+            search_progress(f'Searching for fan: address {address}/247')
             time.sleep(max(.005, 40/baud))
             value, error = read_register(port, address)
             if error == 'timeout':
@@ -328,6 +342,7 @@ def discover_address(port, baud):
             return address
         raise RuntimeError('No fan found at addresses 1-247; no writes performed')
     finally:
+        search_progress()
         port.timeout = original_timeout
 
 def main(argv=None):
