@@ -3,7 +3,7 @@
 Standalone ebm-papst fan programming utility for Windows and Linux.
 EMBER programs fans over Modbus RTU using EC-Clone `.modbus` profiles, without requiring EC-Clone or EC-Control to be installed.
 
-![EMBER programming and fault handling](imgs/seiko.png)
+![EMBER programming and fault handling](imgs/seiko.svg)
 
 ## Installation
 
