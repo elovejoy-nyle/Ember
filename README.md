@@ -26,7 +26,7 @@ Linux uses the native Nettle library when available (`libnettle8` or `libnettle8
 If Nettle is unavailable, Oxifish can be installed in a Python virtual environment instead.
 Log out and back in after changing serial port permissions.
 
-## Fan programming — `ecclone12.py`
+## Fan programming - `ecclone12.py`
 
 Connect a powered Modbus programmer to **one fan at a time**. 
 The fan programmer used in testing this has 20VDC attached to the comminication terminals gnd, and Vout pins. 
@@ -111,9 +111,9 @@ A green `PASS` indicates success. A red `FAIL` indicates a fault; follow the dis
 If programming is interrupted, the fan may be partially configured. 
 Restore the connection and power before retrying.
 
-## Profile inspection — `ecclone_loader2.py`
+## Profile inspection - `ecclone_loader2.py`
 
-Read, validate, compare and export EC-Clone version 4 `.modbus` profiles without connecting a fan. 
+Read, validate, compare and export EC-Clone `.modbus` profiles without connecting a fan. 
 This utility does not program hardware. 
 
 ```bash
