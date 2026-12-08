@@ -1,0 +1,85 @@
+\documentclass[]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{etoolbox}
+\usepackage{listings}
+\usepackage{url}
+%opening
+\title{Using Ember to program E360 Fans}
+\author{Nyle Systems Control Group}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+
+\end{abstract}
+
+
+\section*{Equipment Requirements:}
+Fan Programming tool, E360 box fans.
+\begin{figure}
+	\centering
+	\includegraphics[width=0.7\linewidth]{programmer}
+	\caption{E360 fan programmer}
+	%\label{fig:programmer}
+\end{figure}
+
+
+
+\section*{Software Requirements:}
+EMBER requirements are integrated into the EOL Cart.
+Supporting library: https://github.com/elovejoy-nyle/Ember
+
+
+\section*{Process:}
+The Fans require power to be programmed. 
+The programmer intended for use in programming the Emb-Pasbst box fans, has a 20V Dewalt battery attachment. 
+Be sure your battery is charged, and connected prior to attempting programming. 
+
+
+
+\begin{itemize}
+	\item Remove the electrical access cover.
+	\item insert the programming cable
+	\item Attach the battery, to the programming tool
+	\item insert the usb cable into your computer. 
+	\item scan the fan profile you want to install.
+	\item success / Fail reported in GREEN / RED: observe results
+	\item be sure to program both fans.
+\end{itemize}
+
+\begin{figure}
+	\centering
+	\includegraphics[width=0.7\linewidth]{Harness}
+	\caption{Programmer attached to fan, Power indicated}
+	%\label{fig:Programmer attached to fan, Power indicated}
+\end{figure}
+
+
+ Left: \textbf{Device Address 1}, Right, \textbf{Device address 2}
+\\
+\textbf{Tear-down: }
+\begin{itemize}
+	\item disconnect the battery from the programming tool
+	\item disconnect the Programmer from the fan.
+	\item disconnect the modbus adapter from the PC 
+	\item if applicable, reattach the fan communication terminal block.
+\end{itemize}
+To remove the Programmer from the Fan, firmly grip the gray connector, gently push the retaining clip to the side, and pull the programmer terminal block straight out of the connector. \\
+\textit{Failing to do so gingerly may result in the clip being damaged, putting unnecessary strain on the fan programming tool wires, or other damage to the fan, such as bending of the interface pins}.\\
+
+
+\end{document}
