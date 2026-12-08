@@ -16,7 +16,7 @@
 \usepackage{listings}
 \usepackage{url}
 %opening
-\title{Using Ember to program E360 Fans}
+\title{Program E360 Fans using end of line cart}
 \author{Nyle Systems Control Group}
 
 \begin{document}
@@ -52,14 +52,19 @@ Fan Bar-codes:
 \end{figure}
 %wonder how to make these side by side and about 1/4th the size...
 
-
+\newpage
 \section*{Process:}
-The Fans require power to be programmed. 
-The programmer intended for use in programming the Emb-Pasbst box fans, has a 20V Dewalt battery attachment. 
-Be sure your battery is charged, and connected prior to attempting programming. 
-When the battery is initialy connected to the Fan Programming tool, the Green light on the fan may blink serveral times.
-When the LED is solid green, continuously on, the fan is ready to be programmed. Once the Green LED is no longer flashing,  Scan the appropriate bar code.
 
+E360 Fan programming is available from the Main page. When programming E360 fans, you need to know which fan is placed on which side of the E360.
+The left fan is address 1, while the Right side is address 2. you may find labels on the fans indicating their position. 
+To program the E360 fans, first attach the E360 Fan programmer to the fan you want to program. Then scan the appropriate bar code for the fan being programmed. 
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.5\linewidth]{mainPage}
+	\caption{Main Page}
+	\label{fig:mainpage}
+\end{figure}
 
 \begin{itemize}
 	\item Remove the electrical access cover.
@@ -70,16 +75,21 @@ When the LED is solid green, continuously on, the fan is ready to be programmed.
 	\item success / Fail reported in GREEN / RED: observe results
 	\item be sure to program both fans.
 \end{itemize}
-%texstudio needs to make picture apply here the default
+
+The Fans require power to be programmed. 
+The programmer intended for use in programming the Emb-Pasbst box fans, has a 20V Dewalt battery attachment. 
+Be sure your battery is charged, and connected prior to attempting programming. 
+When the battery is initialy connected to the Fan Programming tool, the Green light on the fan may blink serveral times.
+When the LED is solid green, continuously on, the fan is ready to be programmed. Once the Green LED is no longer flashing,  Scan the appropriate bar code.
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.7\linewidth]{Harness}
+	\includegraphics[width=0.3\linewidth]{Harness}
 	\caption{Programmer attached to fan, Power indicated}
 	%\label{fig:Programmer attached to fan, Power indicated}
 \end{figure}
 
 
- Left: \textbf{Device Address 1}, Right, \textbf{Device address 2}
+% Left: \textbf{Device Address 1}, Right, \textbf{Device address 2}
 \newpage
 \textbf{Tear-down: }
 \begin{itemize}
@@ -93,11 +103,11 @@ To remove the Programmer from the Fan, firmly grip the gray connector, gently pu
 
 \section*{Troubleshooting}
 \textbf{I scanned the wrong bar code!}
-Its ok. If you noticed your mistake, immediately, just leave the fan programmer attached, and scan the appropriate bar code. The utility will reprogram the fan with the appropriate bar code scan. \\
+Its ok. If you noticed your mistake immediately, just leave the fan programmer attached, and scan the appropriate bar code. The utility will reprogram the fan with the appropriate bar code scan. \\
 
 \textbf{The Programmer is attached, the battery is charged, the fan keeps failing to program.}
 The Fan may have an alternate firmware version preventing the fan from being programmed. Contact someone in controls for assistance.
-The alternate firmware is available here:
+The alternate firmware is available here:\\
 https://github.com/elovejoy-nyle/Ember/blob/main/profiles/e360Dump.modbus\\
 
 \textbf{I see this error message.} 
