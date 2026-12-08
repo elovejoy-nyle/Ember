@@ -23,17 +23,13 @@
 
 \maketitle
 
-\begin{abstract}
-
-\end{abstract}
-
 
 \section*{Equipment Requirements:}
 Fan Programming tool, E360 box fans.
 %texstudio needs to make picture apply here the default
-\begin{figure}
+\begin{figure}[H]
 	\centering
-	\includegraphics[width=0.7\linewidth]{programmer}
+	\includegraphics[width=0.4\linewidth]{programmer}
 	\caption{E360 fan programmer}
 	%\label{fig:programmer}
 \end{figure}
@@ -41,16 +37,15 @@ Fan Programming tool, E360 box fans.
 
 
 \section*{Software Requirements:}
-EMBER requirements are integrated into the EOL Cart.
-Supporting library: https://github.com/elovejoy-nyle/Ember
+EMBER: Supporting library: https://github.com/elovejoy-nyle/Ember
 
 Fan Bar-codes: 
 
 \begin{figure}[H]
 	\centering
-	\includegraphics[width=0.35\linewidth]{E360_Left.png}
+	\includegraphics[width=0.35\linewidth]{E360_Left_Fan.png}
 	\hspace{0.06\linewidth}
-	\includegraphics[width=0.35\linewidth]{E360_Right.png}
+	\includegraphics[width=0.35\linewidth]{E360_Right_Fan.png}
 	\caption{E360 Fan Programming Barcodes.
 		Left: Device Address 1. Right: Device Address 2.}
 	\label{fig:e360barcodes}
@@ -62,7 +57,8 @@ Fan Bar-codes:
 The Fans require power to be programmed. 
 The programmer intended for use in programming the Emb-Pasbst box fans, has a 20V Dewalt battery attachment. 
 Be sure your battery is charged, and connected prior to attempting programming. 
-
+When the battery is initialy connected to the Fan Programming tool, the Green light on the fan may blink serveral times.
+When the LED is solid green, continuously on, the fan is ready to be programmed. Once the Green LED is no longer flashing,  Scan the appropriate bar code.
 
 
 \begin{itemize}
@@ -75,7 +71,7 @@ Be sure your battery is charged, and connected prior to attempting programming.
 	\item be sure to program both fans.
 \end{itemize}
 %texstudio needs to make picture apply here the default
-\begin{figure}
+\begin{figure}[H]
 	\centering
 	\includegraphics[width=0.7\linewidth]{Harness}
 	\caption{Programmer attached to fan, Power indicated}
@@ -84,7 +80,7 @@ Be sure your battery is charged, and connected prior to attempting programming.
 
 
  Left: \textbf{Device Address 1}, Right, \textbf{Device address 2}
-\\
+\newpage
 \textbf{Tear-down: }
 \begin{itemize}
 	\item disconnect the battery from the programming tool
@@ -95,5 +91,22 @@ Be sure your battery is charged, and connected prior to attempting programming.
 To remove the Programmer from the Fan, firmly grip the gray connector, gently push the retaining clip to the side, and pull the programmer terminal block straight out of the connector. \\
 \textit{Failing to do so gingerly may result in the clip being damaged, putting unnecessary strain on the fan programming tool wires, or other damage to the fan, such as bending of the interface pins}.\\
 
+\section*{Troubleshooting}
+\textbf{I scanned the wrong bar code!}
+Its ok. If you noticed your mistake, immediately, just leave the fan programmer attached, and scan the appropriate bar code. The utility will reprogram the fan with the appropriate bar code scan. \\
+
+\textbf{The Programmer is attached, the battery is charged, the fan keeps failing to program.}
+The Fan may have an alternate firmware version preventing the fan from being programmed. Contact someone in controls for assistance.
+The alternate firmware is available here:
+https://github.com/elovejoy-nyle/Ember/blob/main/profiles/e360Dump.modbus\\
+
+\textbf{I see this error message.} 
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{Programmer_Disconnected}
+	\caption{}
+	\label{fig:programmerdisconnected}
+\end{figure}
+This message may occur if the programmer is not properly seated, disconnected, or is of the wrong type. Check that you are using the appropriate fan programming tool, and that it is properly seated in the cart PC. 
 
 \end{document}
