@@ -37,7 +37,8 @@ Install both applications, and download the e360 fan profile.\\
 Both Fans use the same profile, but with different assigned addresses.
 
 \section*{Additional Resources:}
-
+EC-Clone User manual:\\
+https://github.com/elovejoy-nyle/Ember/blob/main/DOCS/EC-Clone\_Manual\_English.pdf
 \section*{Process:}
 The Fans require power to be programmed.  For convenience we use a 20VDC Dewalt battery on the GND and Vout Terminals
 
@@ -63,7 +64,7 @@ doble click the profile you want to load. EC-Clone will open. If the programmer 
 \end{figure}
 
 
-\newpage
+%\newpage
 
 \begin{figure}[H]
 	\centering
@@ -85,7 +86,7 @@ After selecting the correct address, and clicking \textbf{Write to device}  you 
 
 
 \newpage
-Tear-down: 
+\textbf{Tear-down: }
 \begin{itemize}
 	\item disconnect the modbus adapter from the PC
 	\item disconnect the battery from the programming tool
@@ -101,19 +102,21 @@ Tear-down:
  These steps are listed in order to mitigate risks to the fans, and your PC. The risk of inserting and removing powered electronics to systems is low, but can be avoided by following these steps in order.
 
 \section*{Troubleshooting:}
-There are Firmware variants of the EMB-Pabst fans. The variants are not clearly labeled anywhere on the fans. The program will fail to write.\\ 
+There are Firmware variants of the EMB-Pabst fans. \\
+Variants are not clearly labeled anywhere on the fans. The program will fail to write.\\ 
 A variety of cryptic messages, may appear, possibly in German. If this happens, the simplest solution is to use the alternate Firmware Profile file:
 "e360Dump.modbus"
-It is the same configuration of the e360 fan, but using the modified firmware file. 
-
-What to do if one of the two fans has the alternate firmware: \textbf{Dont worry about it}. The configurations are the same. Just make sure that the appropriate Device Address is selected before programming. 
+It is the same configuration of the e360 fan, but using the modified firmware file. \\
 The alternate firmware is available here:\\
 https://github.com/elovejoy-nyle/Ember/blob/main/profiles/e360Dump.modbus\\
+
+What to do if one of the two fans has the alternate firmware: \textbf{Dont worry about it}. The configurations are the same. Just make sure that the appropriate Device Address is selected before programming. \\
+
 
 \textbf{other nuisance operations}: EC-Clone and EC-Control can not both operate at the same time. 
 The EC-Clone application may finish writing to the fan, but not release the control over the programmer, 
 thus making EC-Control unusable. Watch for the controller LED to stop flashing, close EC-Clone, and retry EC-Control.
-The modbus control release bug may persist, unplugging, and replugging the programmer typicly resolves this issue.
+The modbus control release bug may persist; unplugging, and reinsert the programmer typically resolves this issue.
 
 
 
