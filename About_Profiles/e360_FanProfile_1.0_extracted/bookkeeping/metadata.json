@@ -1,0 +1,124 @@
+{
+  "source": "e360_FanProfile_1.0.modbus",
+  "source_sha256": "5a5fb3afb9e60bf1a7f849ecbd4725cc4d2d69d40c34d480123f5b40c09122a9",
+  "decoded_sha256": "d036349c135b26a9e40e9b3ac2ddf169a7fd09eab262b032be8cb98bc7919bd2",
+  "file_size": 10919,
+  "format_version": 4,
+  "file_type": 0,
+  "protocol_dll": "modbus.dll",
+  "protocol_name": "MODBUS (ebm-papst)",
+  "holding_array_offset": 3047,
+  "timestamp_delphi_days": 45182.40173795139,
+  "timestamp_interpretation": "2023-09-13T09:38:30.159",
+  "timezone": "GMT-04",
+  "computer_name": "",
+  "user_name": "",
+  "identification": 19,
+  "fan_address": 1,
+  "program_version_raw_hex": "30000103",
+  "program_version_raw_u32": 50397232,
+  "converter_type_raw": 1,
+  "converter_address": "COM4",
+  "optional_flags": 72,
+  "optional_headers": {
+    "creator_permission": {
+      "offset": 392,
+      "length": 3,
+      "payload_hex": "00",
+      "permission_level_raw": 0
+    },
+    "input_registers": {
+      "offset": 395,
+      "length": 2652,
+      "payload_hex": null,
+      "count": 331
+    }
+  },
+  "absent_optional_headers": [
+    "android_metadata",
+    "copy_counter",
+    "rfid_data",
+    "description",
+    "creator"
+  ],
+  "holding_count": 983,
+  "input_count": 331,
+  "checksum": "FC4536AA",
+  "checksum_valid": true,
+  "unaccounted_bytes": 0,
+  "separate_archive_detected": false,
+  "sections": [
+    {
+      "name": "prefix",
+      "offset": 0,
+      "offset_hex": "0x0",
+      "length": 3,
+      "end_exclusive": 3,
+      "sha256": "3ee0d7c44a58950b18c1e01b912ed0e08549ff905fbf7010318a44d3e2efb8db"
+    },
+    {
+      "name": "protocol_header",
+      "offset": 3,
+      "offset_hex": "0x3",
+      "length": 124,
+      "end_exclusive": 127,
+      "sha256": "a738d104c406d481f251e0f2c2930470b142a0241ebafe81caf90234290d8035"
+    },
+    {
+      "name": "common_header",
+      "offset": 127,
+      "offset_hex": "0x7f",
+      "length": 192,
+      "end_exclusive": 319,
+      "sha256": "d0719d55d1ba4b1f00bc63022f2037b0b9f9bbdf67121cb9916788887dee29f0"
+    },
+    {
+      "name": "load_save_header",
+      "offset": 319,
+      "offset_hex": "0x13f",
+      "length": 69,
+      "end_exclusive": 388,
+      "sha256": "bdd3218fa0be858e8f0ba5d3d115f4f0aa0da3328d29b8a1f46961ddf521cb18"
+    },
+    {
+      "name": "optional_flags",
+      "offset": 388,
+      "offset_hex": "0x184",
+      "length": 4,
+      "end_exclusive": 392,
+      "sha256": "97f3f29734d22b764958054cf0fcce9cb81a679be081fb982af63bf246237d49"
+    },
+    {
+      "name": "creator_permission",
+      "offset": 392,
+      "offset_hex": "0x188",
+      "length": 3,
+      "end_exclusive": 395,
+      "sha256": "3e4479e6b5a0a3bed1440325ca4bb09327a1dfb39c28bdd59de53a687ade0105"
+    },
+    {
+      "name": "input_registers",
+      "offset": 395,
+      "offset_hex": "0x18b",
+      "length": 2652,
+      "end_exclusive": 3047,
+      "sha256": "bb88f3282c1c48f4804eb24dc85172262c648f9fd7d823502d65d00b0a9bb665"
+    },
+    {
+      "name": "holding_registers",
+      "offset": 3047,
+      "offset_hex": "0xbe7",
+      "length": 7868,
+      "end_exclusive": 10915,
+      "sha256": "58ec91545f6836f13a861ed4fef2c9301f589adfbe346e97eff78689feb19f68"
+    },
+    {
+      "name": "checksum",
+      "offset": 10915,
+      "offset_hex": "0x2aa3",
+      "length": 4,
+      "end_exclusive": 10919,
+      "sha256": "4d07af45e0326f0b88adcdf349e9ed4f539bed6bcfdaac16200bb2c9c01ab2bf"
+    }
+  ]
+}

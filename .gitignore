@@ -1,3 +1,7 @@
+#scratch files
+test/
+scratch/
+
 # LaTeX build artifacts
 *.aux
 *.log
