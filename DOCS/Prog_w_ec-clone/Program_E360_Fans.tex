@@ -16,7 +16,7 @@
 \usepackage{listings}
 \usepackage{url}
 %opening
-\title{Programing EMB-PABST E360 Fans}
+\title{Programming EMB-PABST E360 Fans}
 \author{Nyle Systems Controls Group}
 
 \begin{document}
@@ -27,14 +27,16 @@
 \section*{Equipment Requirements:}
 Fan Programming tool.
 \section*{Software Requirements:}
-EC-Control, EC-Clone
-these are not direct downloads, and may take time to aquire through Emb-Pabst. Be sure if you need to program Embpabst fans to download the software in advanced. \\
+EC-Control, EC-Clone\\
+These are not direct downloads, and may take time to acquire through Emb-Pabst. \\Be sure if you need to program Embpabst fans to download the software in advance. \\
 https://www.ebmpapst.com/us/en/support/downloads/software/ec-control.html \\
 https://www.ebmpapst.com/us/en/support/downloads/software/ec-clone.html \\
 The standard E360 fan profile is available here:\\
 https://github.com/elovejoy-nyle/Ember/blob/main/profiles/e360\_FanProfile\_1.0.modbus
 Install both applications, and download the e360 fan profile.\\
 Both Fans use the same profile, but with different assigned addresses.
+
+\section*{Additional Resources:}
 
 \section*{Process:}
 The Fans require power to be programmed.  For convenience we use a 20VDC Dewalt battery on the GND and Vout Terminals
@@ -49,8 +51,16 @@ The Fans require power to be programmed.  For convenience we use a 20VDC Dewalt 
 	\item select Change device address to match the fan you are programming.
 	\item click Write to device
 \end{itemize}
-\textbf{Please Note: } Only 1 fan may be programmed at a time using the fan programming tool
 
+\newpage
+\textbf{Please Note: } Only 1 fan may be programmed at a time using the fan programming tool
+doble click the profile you want to load. EC-Clone will open. If the programmer is attached and powered, you should be able to click \textbf{Write to device} Change the device address, and select Change device address as necessary. 
+\begin{figure}
+	\centering
+	\includegraphics[width=0.6\linewidth]{write_Fan_Profile}
+	\caption{example address: click write to device }
+	\label{fig:writefanprofile}
+\end{figure}
 
 
 \newpage
