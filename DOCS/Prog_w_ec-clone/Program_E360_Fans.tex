@@ -27,12 +27,17 @@
 \section*{Equipment Requirements:}
 Fan Programming tool.
 \section*{Software Requirements:}
-EC-Control
-EC-Clone
-
+EC-Control, EC-Clone
+these are not direct downloads, and may take time to aquire through Emb-Pabst. Be sure if you need to program Embpabst fans to download the software in advanced. \\
+https://www.ebmpapst.com/us/en/support/downloads/software/ec-control.html \\
+https://www.ebmpapst.com/us/en/support/downloads/software/ec-clone.html \\
+The standard E360 fan profile is available here:\\
+https://github.com/elovejoy-nyle/Ember/blob/main/profiles/e360\_FanProfile\_1.0.modbus
+Install both applications, and download the e360 fan profile.\\
+Both Fans use the same profile, but with different assigned addresses.
 
 \section*{Process:}
-The Fans require power to be programmed.  
+The Fans require power to be programmed.  For convenience we use a 20VDC Dewalt battery on the GND and Vout Terminals
 
 \begin{itemize}
 	\item Remove the electrical access cover.
@@ -47,6 +52,29 @@ The Fans require power to be programmed.
 \textbf{Please Note: } Only 1 fan may be programmed at a time using the fan programming tool
 
 
+
+\newpage
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{change_addr}
+	\caption{Be sure to select Change device address }
+	\label{fig:changeaddr}
+\end{figure}
+
+
+After selecting the correct address, and clicking \textbf{Write to device}  you may be presented with this message. Click \textbf{Ja}.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{"Articles differ"}
+	\caption{Click Ja}
+	\label{fig:articles-differ}
+\end{figure}
+
+
+
+
+\newpage
 Tear-down: 
 \begin{itemize}
 	\item disconnect the modbus adapter from the PC
@@ -69,25 +97,33 @@ A variety of cryptic messages, may appear, possibly in German. If this happens, 
 It is the same configuration of the e360 fan, but using the modified firmware file. 
 
 What to do if one of the two fans has the alternate firmware: \textbf{Dont worry about it}. The configurations are the same. Just make sure that the appropriate Device Address is selected before programming. 
+The alternate firmware is available here:\\
+https://github.com/elovejoy-nyle/Ember/blob/main/profiles/e360Dump.modbus\\
 
-\textbf{other nuisance operations}: EC-Clone and EC-Control can not bother operate at the same time. 
+\textbf{other nuisance operations}: EC-Clone and EC-Control can not both operate at the same time. 
+The EC-Clone application may finish writing to the fan, but not release the control over the programmer, 
+thus making EC-Control unusable. Watch for the controller LED to stop flashing, close EC-Clone, and retry EC-Control.
+The modbus control release bug may persist, unplugging, and replugging the programmer typicly resolves this issue.
 
+
+
+\newpage
 \section*{Optional Software config:}
 The EC-Clone, and EC-Control applications have passwords to use the software. 
 passwd: \textbf{ECisCOOL}
 
 the password is annoying though. you can set the software to not prompt for a password, by changing the password to an empty field. This makes using the software less annoying. Once configured to no password, you'll never be prompted for a password again.
-\begin{figure}
+\begin{figure}[H]
 	\centering
 	\includegraphics[width=0.7\linewidth]{ec_control_pass}
-	\caption{}
+	\caption{EC Control Password set to empty string}
 	\label{fig:eccontrolpass}
 \end{figure}
 
-\begin{figure}
+\begin{figure}[H]
 	\centering
 	\includegraphics[width=0.7\linewidth]{ec-clone_pass}
-	\caption{}
+	\caption{Setting EC-Clone password to empty string}
 	\label{fig:ec-clonepass}
 \end{figure}
 
